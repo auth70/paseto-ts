@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.8 (2026-12-01)
+
+- Update dependencies
+
 ## 2.0.7 (2026-08-25)
 
 - Update error messages to use template literals to improve readability and remove \"\" quotes

@@ -1,6 +1,6 @@
 {
   "name": "paseto-ts",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "description": "PASETO v4 (encrypt, decrypt, sign & verify) in TypeScript",
   "type": "module",
   "keywords": [
@@ -44,7 +44,7 @@
   ],
   "dependencies": {
     "@stablelib/blake2b": "^2.0.1",
-    "@stablelib/ed25519": "^2.1.0",
+    "@stablelib/ed25519": "^2.1.1",
     "@stablelib/xchacha20": "^2.0.1"
   },
   "exports": {
@@ -92,5 +92,8 @@
       "types": "./dist/lib/validate.d.ts",
       "import": "./dist/lib/validate.js"
     }
+  },
+  "allowScripts": {
+    "esbuild@0.15.18": true
   }
 }
